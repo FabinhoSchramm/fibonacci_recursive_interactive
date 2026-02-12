@@ -20,9 +20,7 @@ def fibonacci_interactive(n):
         return calcular_fibonacci_anterior(n)
 
 def fibonacci_recursive(n):
-    if n == 0:
-        return n
-    elif n == 1:
+    if n == 0 or n == 1:
         return n
     else:
         return fibonacci_recursive(n - 1) + fibonacci_recursive(n - 2)
