@@ -14,9 +14,7 @@ def calcular_fibonacci_anterior(n):
         return element1 + element2
 
 def fibonacci_interactive(n):
-    if n == 0:
-        return n
-    elif n == 1:
+    if n == 0 or n == 1:
         return n
     else:
         return calcular_fibonacci_anterior(n)
